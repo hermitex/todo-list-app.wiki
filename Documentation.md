@@ -134,55 +134,51 @@ The following list presents **bugs** and the way they were corrected:
 
 Basing on audit analysis it can be stated that the page loads fast, uses a small amount of memory, and displays content immediately. It is based only on `html`, `css` and `vanilla javascript` sources and doesn't require any media files, like images or video as well as fonts or heavy and complicated style files.
 
-Audit was performed using ***Developer Tools*** in ***Chrome*** browser (v.64, 64-bit) on Windows 10 machine. The tested page was hosted on GitHub pages at this following link [kristoferek.github.io/todo-list-app/](https://kristoferek.github.io/todo-list-app/).
+Audit was performed using ***Developer Tools*** in ***Chrome*** browser (v.64, 64-bit) on Windows 10 machine. The tested page was hosted on [GitHub Pages](https://hermitex.github.io/todo-list-app/).
 
 ### Loading
 
 *(The worst achieved result)*
 
-- Transferred: **27.7 KB**
-- Transfer time: **625ms**
-- DOM loads: **507ms**
-- Page loads in: **652ms**
-- JS memory heap: **9.2 - 17.2MB**
+- Transferred: **30.7 KB**
+- Transfer time: **615ms**
+- DOM loads: **557ms**
+- Page loads in: **642ms**
+- JS memory heap: **8.2 - 16.2MB**
 
-The majority of the loading time is done by JS scripting - over *50%*, while rendering and painting take less than *10%*.
+The majority of the loading time is done by JS scripting - over *55%*, while rendering and painting take less than *15%*.
 
 Memory required by the application to start is lower than *20MB* which is more than suitable for the majority of devices (even older ones).
 
 Loading testing results are available below:
 
-[![Overview](./img/loading_th.jpg)](./img/loading.jpg) | [![Performance](./img/loading_performance_th.jpg)](./img/loading_performance.jpg)
----|---
-[![Memory](./img/loading_memory_th.jpg)](./img/loading_memory.jpg) | [![Scripting](./img/loading_scripting_th.jpg)](./img/loading_scripting.jpg)
+
 
 ### Operating
 
 During analysis, basic operations on the app were performed. The main conclusion is that the app keeps memory, computing power, and GPU load on a constant level.  
 
 1. Operation of **typing in, adding, and deleting of two list elements**
-
-    - scripting: **16ms**
-    - rendering: **70.4ms**
+    - loading: **10ms**
+    - scripting: **11ms**
+    - rendering: **9ms**
     - memory usage: **+(<2)%**
 
-  [![Performance](./img/adding_performance_th.jpg)](./img/adding_performance.jpg) [![Memory](./img/adding_memory_th.jpg)](./img/adding_memory.jpg)
+
 
 2. Operation of continuously **switching three basic views** between All, Active, Completed
 
     - scripting: **12.2ms**
-    - rendering: **32.7ms**
+    - rendering: **15.7ms**
     - memory usage: **-(<1)%**
 
-  [![Performance](./img/switch_performance_th.jpg)](./img/switch_performance.jpg) [![Memory](./img/switch_memory_th.jpg)](./img/switch_memory.jpg)
 
 3. Operation of **marking one task completed**
 
-    - scripting: **2.7ms**
-    - rendering: **27.6ms**
+    - scripting: **2.5ms**
+    - rendering: **28.6ms**
     - memory usage: **-(<1)%**
 
-  [![Performance](./img/marking_performance_th.jpg)](./img/marking_performance.jpg) [![Memory](./img/marking_memory_th.jpg)](./img/marking_memory.jpg)
 
 4. Operation of **clearing three completed tasks**
 
@@ -190,7 +186,6 @@ During analysis, basic operations on the app were performed. The main conclusion
     - rendering: **11.3ms**
     - memory usage: **-(<1)%**
 
-  [![Performance](./img/clearing_performance_th.jpg)](./img/clearing_performance.jpg) [![Memory](./img/clearing_memory_th.jpg)](./img/clearing_memory.jpg)
 
 Operating a fully loaded application requires minimum recourses. It shows low memory usage, short scripting, and rendering times..
 
@@ -215,19 +210,16 @@ These is results of the basic audit for **todolistme** page beneath.
 
 *(The worst achieved result)*
 
-- Transferred: **1100 KB**
-- Transfer time: **5340ms**
-- DOM loads: **1290ms**
-- Page loads in: **3360ms**
-- JS memory heap: **11.4 - 74.7MB**
+- Transferred: **1109 KB**
+- Transfer time: **5370ms**
+- DOM loads: **1300ms**
+- Page loads in: **3370ms**
+- JS memory heap: **10.4 - 75.7MB**
 
 The majority of the loading time is done by JS scripting - over 60% while rendering and sources loading, painting take less approximately 10%. Memory required by the application to start is over 74MB.
 
 Loading analysis results are available below:
 
-[![Overview](./img/c_loading_th.jpg)](./img/c_loading.jpg) | [![Performance](./img/c_loading_performance_th.jpg)](./img/c_loading_performance.jpg)
----|---
-[![Memory](./img/c_loading_memory_th.jpg)](./img/c_loading_memory.jpg) | [![Scripting](./img/c_loading_scripting_th.jpg)](./img/c_loading_scripting.jpg)
 
 
 ## Competitor comparison
