@@ -21,18 +21,19 @@ You can see it working here:
 
 The app repository is available here:
 
-*[github.com/kristoferek/todo-list-app](https://github.com/kristoferek/todo-list-app/)*
+*[github.com/hermitex/todo-list-app]
+(https://github.com/hermitex/todo-list-app/)*
 
-App is a kind of model showing how to implement MVC approach in JavaScript. Model, Controller, View (MVC) methodology separates data logic (model) from display functionality (View) and manages them using separate entity (Controller).
+The application embraces the implementation of the MVC approach in JavaScript. The Model, Controller, View (MVC) methodology separates data logic (model) from display functionality (View) and manages them using a separate entity (Controller).
 
-The managing part of program (Controller) is responsible for:
+The managing part of the program (Controller) is responsible for:
 1.  listening to user actions from View,
 2.  calling Model to perform requested operations,
 3.  calling View to display results from Model  
 
 
 ## Program specification
-You can find detailed description of all functions in [file javascript.md](./javascript.md). It was generated automatically from JavaScript files using 'documentations' script.
+[Here](https://github.com/hermitex/todo-list-app/wiki/Program-Specification) is a detailed description of the project specification. 
 
 ### **HTML** file
 - **index.htm** is the only HTML file in project. It is the application entry point.
@@ -45,8 +46,8 @@ You can find detailed description of all functions in [file javascript.md](./jav
 All the actions and user interactions are managed by JavaScript files.
 
 #### MVC model
--  **app.js** creates an instance of program by initiating Model, View and Controller
--  **controller.js** defines all user action listeners, delivers methods that connects View interactions with Model operations
+-  **app.js** creates an instance of the program by initiating Model, View, and Controller
+-  **controller.js** defines all user action listeners, delivers methods that connect View interactions with Model operations
 -  **model.js** defines data management methods
 -  **view.js** defines data displaying methods
 
@@ -62,21 +63,21 @@ Two stages of testing were performed: ***manual*** testing and ***automatic Jasm
     -  misspelling function declaration "addItem"
     -  risky random ID generating for list elements without checking its past occurrence
 
-2. Process of **automatic Jasmine testing** required writing additional test to already written ones. Basing on existing testing strategy new tests where added. Newly created tests were supposed to check following cases:
+2. Process of **automatic Jasmine testing** required writing additional tests to already written ones. Basing on the existing testing strategy new tests were added. Newly created tests were supposed to check the following cases:
     -  should show entries on start-up
     -  should show active entries
     -  should show completed entries
-    -  should show the content block when todos exists
+    -  should show the content block when todos exist
     -  should highlight "All" filter by default
     -  should toggle all todos to completed
     -  should update the view
     -  should add a new todo to the model
     -  should remove an entry from the model
 
-During test writing for styling of checkbox state another **bug** was found . There was impropriate ID declaration in `<label>` selector preventing proper element styling  
+During test writing for the styling of checkbox state another **bug** was found. There was impropriate ID declaration in the `<label>` selector preventing proper element styling  
 
 ## Bug fixing
-Following list presents **bugs** and the way they were corrected:
+The following list presents **bugs** and the way they were corrected:
 
 -  in ***controller.js***
 
@@ -136,9 +137,9 @@ Following list presents **bugs** and the way they were corrected:
 
 ## Audit
 
-Basing on audit analysis it can be stated that page loads fast, uses small amount of memory and displays content immediately. It is based only on `html`, `css` and `vanilla javascript` sources and doesn't require any media files, like images or video as well as fonts or heavy and complicated style files.
+Basing on audit analysis it can be stated that the page loads fast, uses a small amount of memory, and displays content immediately. It is based only on `html`, `css` and `vanilla javascript` sources and doesn't require any media files, like images or video as well as fonts or heavy and complicated style files.
 
-Audit was performed using ***Developer Tools*** in ***Chrome*** browser (v.64, 64-bit) on Windows 10 machine. Tested page was hosted on github pages at this following link [kristoferek.github.io/todo-list-app/](https://kristoferek.github.io/todo-list-app/).
+Audit was performed using ***Developer Tools*** in ***Chrome*** browser (v.64, 64-bit) on Windows 10 machine. The tested page was hosted on GitHub pages at this following link [kristoferek.github.io/todo-list-app/](https://kristoferek.github.io/todo-list-app/).
 
 ### Loading
 
@@ -150,11 +151,11 @@ Audit was performed using ***Developer Tools*** in ***Chrome*** browser (v.64, 6
 - Page loads in: **652ms**
 - JS memory heap: **9.2 - 17.2MB**
 
-The majority of loading time is done by JS scripting - over *50%*, while rendering and painting take less then *10%*.
+The majority of the loading time is done by JS scripting - over *50%*, while rendering and painting take less than *10%*.
 
-Memory required by application to start is lower then *20MB* which is more then suitable for majority of devices (even older ones).
+Memory required by the application to start is lower than *20MB* which is more than suitable for the majority of devices (even older ones).
 
-Loading testing results are available on below:
+Loading testing results are available below:
 
 [![Overview](./img/loading_th.jpg)](./img/loading.jpg) | [![Performance](./img/loading_performance_th.jpg)](./img/loading_performance.jpg)
 ---|---
@@ -162,9 +163,9 @@ Loading testing results are available on below:
 
 ### Operating
 
-During analysis basic operations on app were performed. Main conclusion is that app keeps memory, computing power and GPU load on constant level.  
+During analysis, basic operations on the app were performed. The main conclusion is that the app keeps memory, computing power, and GPU load on a constant level.  
 
-1. Operation of **typing in, adding and deleting of two list elements**
+1. Operation of **typing in, adding, and deleting of two list elements**
 
     - scripting: **16ms**
     - rendering: **70.4ms**
@@ -196,13 +197,13 @@ During analysis basic operations on app were performed. Main conclusion is that 
 
   [![Performance](./img/clearing_performance_th.jpg)](./img/clearing_performance.jpg) [![Memory](./img/clearing_memory_th.jpg)](./img/clearing_memory.jpg)
 
-Operating fully loaded application requires minimum recourses. It shows low memory usage, short scripting and rendering times..
+Operating a fully loaded application requires minimum recourses. It shows low memory usage, short scripting, and rendering times..
 
 ## Competitor audit
 
-According recommendation competitors webpage [todolistme.net](http://todolistme.net/) was examined too. It is much more sophisticated solution. In addition to todo-list-app it contains following functionalities:
+According to recommendation competitors' webpage [todolistme.net](http://todolistme.net/) was examined too. It is a much more sophisticated solution. In addition to todo-list-app it contains the following functionalities:
 
-- subpages with instructions, contact information and development options,
+- subpages with instructions, contact information, and development options,
 - registration,
 - synchronizing,
 - printing,
@@ -213,7 +214,7 @@ According recommendation competitors webpage [todolistme.net](http://todolistme.
 
 
 As these two apps differ a lot and **todolistme** is far more developed solution only basic parameters comparison was analyzed.
-There is results of basic audit for **todolistme** page beneath.
+These is results of the basic audit for **todolistme** page beneath.
 
 ### Loading "todolistme"
 
@@ -225,7 +226,7 @@ There is results of basic audit for **todolistme** page beneath.
 - Page loads in: **3360ms**
 - JS memory heap: **11.4 - 74.7MB**
 
-The majority of loading time is done by JS scripting - over 60%, while rendering and sources loading, painting take less approximately 10%. Memory required by application to start is over 74MB.
+The majority of the loading time is done by JS scripting - over 60% while rendering and sources loading, painting take less approximately 10%. Memory required by the application to start is over 74MB.
 
 Loading analysis results are available below:
 
@@ -255,7 +256,7 @@ JS memory heap: | **9.2 - 17.2MB** | **11.4 - 74.7MB**
 - Ready to use and sophisticated solution
 - Plenty of useful functionalities
 - Custom design
-- Number of well optimized images for better user experience and well optimized css
+- Number of well-optimized images for better user experience and well-optimized CSS
 - Well supported
 
 ***Cons (-)***
@@ -275,7 +276,7 @@ JS memory heap: | **9.2 - 17.2MB** | **11.4 - 74.7MB**
 - Fast loading and operating
 - Low memory consumption
 - Low data transfer
-- Based on MVC model easy to understand and develop
+- Based on the MVC model easy to understand and develop
 - Well commented code
 - Minimalistic design
 
@@ -288,9 +289,9 @@ JS memory heap: | **9.2 - 17.2MB** | **11.4 - 74.7MB**
 
 ## Conclusions
 
-App ***todo-list-app*** performs very efficient comparing to competitor. There is a space for further developments with regards of keeping app small and quick. It would be optimal to use dedicated CSS and continuing using vanilla JavaScript.
+App ***todo-list-app*** performs very efficiently compared to competitors. There is a space for further developments with regards to keeping the app small and quick. It would be optimal to use dedicated CSS and continuing using vanilla JavaScript.
 
-To-do-app can be developed as a sole application as well as a very efficient module to be combined in a larger project. One of the key challenges is to chose appropriate storage solution, that will allow to maintain its biggest advantages:
+To-do-app can be developed as a sole application as well as a very efficient module to be combined in a larger project. One of the key challenges is to choose an appropriate storage solution, that will allow maintaining its biggest advantages:
 
 * simplicity
 * speed
