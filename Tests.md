@@ -1,1 +1,0 @@
-## What tests are used in the app?
