@@ -1,1 +1,0 @@
-## Welcome to the UML representation of the app
