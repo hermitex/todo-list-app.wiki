@@ -83,59 +83,46 @@ During test writing for styling of checkbox state another bug was found . There 
 Bug fixing
 The following list presents bugs and the way they were corrected:
 
-in controller.js
+* in _controller.js_
 found
 
-  `Controller.prototype.adddItem`
+  `Controller.prototype.addd]Item`
 replaced with
 
   `Controller.prototype.addItem`
-in index.html
+* _in index.html_
 found
-
-`  <input class="toggle-all" type="checkbox">`
-`replaced with`
-
-  `<input class="toggle-all" id="toggle-all" type="checkbox">`
-`in store.js`
-
-found
-
-`  for (var i = 0; i < 6; i++) {`
-    `newId += charset.charAt(Math.floor(Math.random() * charset.length));`
-  `}`
+`
+<input class="toggle-all" type="checkbox">
+`
+ 
 replaced with
 
-`  var isUnique = false;`
+ ` <input class="toggle-all" id="toggle-all" type="checkbox">`
+* in _store.js_
+found
+`
+  for (var i = 0; i < 6; i++) {
+    newId += charset.charAt(Math.floor(Math.random() * charset.length));
+  }
+`
 
-  `while (!isUnique){`
-    `for (var i = 0; i < 6; i++) {`
-      `newId += charset.charAt(Math.floor(Math.random() * charset.length));`
-    `}`
-    `isUnique = true;`
-    `for (var i = 0; i < todos.length; i++) {`
-      `if (todos[i].id == newId) {`
-        `isUnique = false;`
-      `}`
-    `}`
-  `}`
-Audit
-Basing on audit analysis it can be stated that page loads fast, uses small amount of memory and displays content immediately. It is based only on html, css and vanilla javascript sources and doesn't require any media files, like images or video as well as fonts or heavy and complicated style files.
+replaced with
+`
+ var isUnique = false;
 
-Audit was performed using Developer Tools in Chrome browser (v.64, 64-bit) on Windows 10 machine. Tested page was hosted on github pages at this following link kristoferek.github.io/todo-list-app/.
+  while (!isUnique){
+    for (var i = 0; i < 6; i++) {
+      newId += charset.charAt(Math.floor(Math.random() * charset.length));
+    }
+    isUnique = true;
+    for (var i = 0; i < todos.length; i++) {
+      if (todos[i].id == newId) {
+        isUnique = false;
+      }
+    }
+  }
 
-Loading
-(The worst achieved result)
-
-Transferred: 27.7 KB
-Transfer time: 625ms
-DOM loads: 507ms
-Page loads in: 652ms
-JS memory heap: 9.2 - 17.2MB
-The majority of loading time is done by JS scripting - over 50%, while rendering and painting take less then 10%.
-
-Memory required by application to start is lower then 20MB which is more then suitable for majority of devices (even older ones).
-
-Loading testing results are available on below:
-
+`
+ 
 
