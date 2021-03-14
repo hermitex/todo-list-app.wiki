@@ -14,15 +14,10 @@
 *Warsaw, 10 March 2018*
 
 ## Introduction
-Todo-list-app is an application that allows to manage a list of tasks to do. It performs adding, updating, deleting and toggling state of each task. It has minimalistic design and basic functionality.
-You can see it working here:
+Todo-list-app is an application that allows to manage a list of tasks to do. It performs adding, updating, deleting, and toggling the state of each task. It has a minimalistic design and basic functionality.
+You can see it working [here](https://hermitex.github.io/todo-list-app/).
 
-*[kristoferek.github.io/todo-list-app](https://kristoferek.github.io/todo-list-app/)*
-
-The app repository is available here:
-
-*[github.com/hermitex/todo-list-app]
-(https://github.com/hermitex/todo-list-app/)*
+The app repository is available [here](https://github.com/hermitex/todo-list-app/).
 
 The application embraces the implementation of the MVC approach in JavaScript. The Model, Controller, View (MVC) methodology separates data logic (model) from display functionality (View) and manages them using a separate entity (Controller).
 
@@ -36,7 +31,7 @@ The managing part of the program (Controller) is responsible for:
 [Here](https://github.com/hermitex/todo-list-app/wiki/Program-Specification) is a detailed description of the project specification. 
 
 ### **HTML** file
-- **index.htm** is the only HTML file in project. It is the application entry point.
+- **index.htm** is the only HTML file in the project. It is the application entry point.
 
 ### **CSS** files
 -  **index.css** - defines all application CSS styles
