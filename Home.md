@@ -5,6 +5,5 @@
 ### Installation
 ### Documentation
 ### Tests
-### UML Diagrams
 ### Competitors Performance
 ### Own Performance
